@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chemistry</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background: linear-gradient(to right, #667eea, #764ba2); 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  flex-wrap: wrap; /* mobile pe elements neeche aa sake */
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: yellow; 
+}
+
+.main {
+  background: url("image/Bio.jpg") no-repeat center center/cover;
+  text-align: center;
+  margin-top: 15px;
+  padding: 100px 20px;
+}
+
+.main p {
+  font-size: 15px;
+  line-height: 30px;
+}
+
+img {
+  width: 600px;
+  max-width: 100%; /* responsive image */
+  border-radius: 20px;
+  margin-top: 30px;
+}
+
+.footer {
+  text-align: center;
+  background: linear-gradient(to right, #667eea, #764ba2); 
+  margin-top: 100px;
+  padding: 15px;
+  color: white;
+}
+
+/* 📱 Mobile screens */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .main {
+    padding: 50px 15px;
+  }
+
+  .main p {
+    font-size: 14px;
+    line-height: 25px;
+  }
+
+  img {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+/* 📱 Small mobiles */
+@media (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  nav ul li a {
+    font-size: 16px;
+  }
+
+  .main {
+    padding: 30px 10px;
+  }
+
+  .main p {
+    font-size: 13px;
+  }
+}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Ali Raza</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Gallery</a></li>
+      </ul>
+    </nav>    
+  </header>
+  <main class="main">
+    <h2>What is Chemistry ?</h2>
+    <p>Chemistry is the branch of science that studies matter, its properties, composition, and the changes it undergoes. Matter is anything that has mass and occupies space, and chemistry helps us understand how different types of matter interact with each other. It is often called the “central science” because it connects physics, biology, geology, and even environmental sciences.
+At its core, chemistry focuses on atoms, molecules, and ions, which are the building blocks of all substances. By studying how these particles bond and react, chemistry explains everything from why water boils to how medicines cure diseases.
+There are several main branches of chemistry:
+Organic Chemistry studies carbon-based compounds.
+Inorganic Chemistry focuses on non-carbon elements and compounds.
+Physical Chemistry examines energy and the physical behavior of matter.
+Analytical Chemistry identifies and measures substances.
+Biochemistry explores chemical processes in living organisms.
+Chemistry plays an important role in everyday life. It helps in developing medicines, creating new materials, improving agriculture, producing clean energy, and protecting the environment.
+In simple words, chemistry explains the invisible world of particles to help us understand and improve the visible world around us.</p>
+  </main>
+  <img src="image/table.jpg" alt="table">
+  <img src="image/pexels-silverkblack-22690751.jpg" alt="pexels-silverkblack-22690751" >
+  <footer class="footer">
+    <p>&copy;chemistry | All Right Reversed</p>
+  </footer>
+</body>
+</html> 
